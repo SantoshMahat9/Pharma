@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Connect | PharmaCore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .map-container { filter: grayscale(100%) invert(92%) contrast(83%); } /* Modern Map Style */
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm py-4 px-8 flex justify-between items-center">
+        <div class="text-2xl font-bold text-blue-900">PHARMA<span class="text-teal-500">CORE</span></div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold uppercase">
+            <a href="index.html" class="hover:text-teal-500">Home</a>
+            <a href="catalog.html" class="hover:text-teal-500">Products</a>
+            <a href="about.html" class="hover:text-teal-500">About</a>
+            <a href="contact.html" class="text-teal-600">Contact</a>
+        </div>
+    </nav>
+
+    <section class="bg-blue-900 py-20 px-8 text-white text-center">
+        <h1 class="text-5xl font-bold mb-4" data-aos="fade-down">Global Reach</h1>
+        <p class="text-blue-200" data-aos="fade-up" data-aos-delay="200">Connect with our specialized departments across the globe.</p>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-16 px-8 grid md:grid-cols-2 gap-12">
+        
+        <div class="glass p-10 rounded-3xl shadow-2xl border border-white" data-aos="fade-right">
+            <h2 class="text-3xl font-bold text-blue-900 mb-6">Send a Message</h2>
+            <form class="space-y-4">
+                <div class="grid grid-cols-2 gap-4">
+                    <input type="text" placeholder="First Name" class="p-4 rounded-xl bg-gray-100 border-none outline-none focus:ring-2 focus:ring-teal-500">
+                    <input type="text" placeholder="Last Name" class="p-4 rounded-xl bg-gray-100 border-none outline-none focus:ring-2 focus:ring-teal-500">
+                </div>
+                <input type="email" placeholder="Business Email" class="w-full p-4 rounded-xl bg-gray-100 border-none outline-none focus:ring-2 focus:ring-teal-500">
+                <select class="w-full p-4 rounded-xl bg-gray-100 border-none outline-none focus:ring-2 focus:ring-teal-500">
+                    <option>Inquiry Type: Product Sales</option>
+                    <option>Inquiry Type: Custom Synthesis</option>
+                    <option>Inquiry Type: Regulatory Support</option>
+                    <option>Inquiry Type: Investor Relations</option>
+                </select>
+                <textarea rows="4" placeholder="How can we help you?" class="w-full p-4 rounded-xl bg-gray-100 border-none outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+                <button class="w-full bg-teal-500 text-white font-bold py-4 rounded-xl hover:bg-teal-600 shadow-lg transition transform hover:scale-[1.02]">Submit Request</button>
+            </form>
+        </div>
+
+        <div class="space-y-8" data-aos="fade-left">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold text-blue-900 mb-4">Corporate Office</h3>
+                <p class="text-gray-600">301, E-Square, Subhash Road,<br>Vile Parle (East), Mumbai - 400057, India</p>
+                <div class="mt-4 flex gap-4 text-teal-600 font-semibold">
+                    <span>📞 +91 8329224214</span>
+                    <span>✉️ Santoshmaha284@gmail.com</span>
+                </div>
+            </div>
+
+            <div class="w-full h-64 bg-gray-200 rounded-3xl overflow-hidden relative shadow-inner">
+                <div class="absolute inset-0 flex items-center justify-center text-gray-400 font-bold uppercase tracking-widest">
+                    Interactive Map Integration
+                </div>
+                </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-teal-50 p-6 rounded-2xl border border-teal-100">
+                    <h4 class="font-bold text-teal-900">Plant 1</h4>
+                    <p class="text-xs text-teal-700 mt-1">Tarapur Industrial Area, Boisar</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100">
+                    <h4 class="font-bold text-blue-900">Plant 2</h4>
+                    <p class="text-xs text-blue-700 mt-1">MIDC, Boisar (Palghar)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12 px-8 text-center mt-20">
+        <p class="text-gray-400 text-sm">© 2026 PharmaCore Life Sciences | Certified WHO-GMP Manufacturer</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // Animation speed
+            once: true,     // Whether animation happens only once
+        });
+    </script>
+</body>
+</html>

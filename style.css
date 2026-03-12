@@ -1,0 +1,98 @@
+/* 1. YOUR ORIGINAL SCROLLBAR STYLING */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #1a365d; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #00a8a8;
+}
+
+/* 2. CUSTOM VARIABLES & SMOOTHNESS */
+:root {
+    --primary-blue: #1a365d;
+    --accent-teal: #00a8a8;
+    --deep-navy: #0a192f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 3. BUTTON HOVER ANIMATIONS */
+.btn-premium {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-premium::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: rgba(255,255,255,0.1);
+    transition: all 0.5s ease;
+    transform: translate(-50%, -50%) rotate(45deg) scale(0);
+}
+
+.btn-premium:hover::after {
+    transform: translate(-50%, -50%) rotate(45deg) scale(1);
+}
+
+/* 4. GLASSMORPHISM (Enhanced for Unique Design) */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); /* Made more transparent for dark themes */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* 5. PRODUCT & IMAGE HOVER EFFECTS */
+.zoom-effect {
+    overflow: hidden;
+    border-radius: 12px;
+}
+.zoom-effect img {
+    transition: transform 0.5s ease;
+}
+.zoom-effect:hover img {
+    transform: scale(1.1);
+}
+
+/* 6. UNIQUE DESIGN UPGRADES (NEW) */
+
+/* Transparent Gradient Text */
+.text-transparent {
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+/* Smooth Pulse Animation for Hero Background */
+@keyframes pulse-slow {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(1.1); }
+}
+
+.animate-pulse {
+    animation: pulse-slow 4s infinite ease-in-out;
+}
+
+/* Asymmetric Card Hover Effect */
+.group:hover .group-hover\:w-full {
+    width: 100%;
+}
+
+/* 7. TYPOGRAPHY REFINEMENT */
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+    font-family: 'Inter', sans-serif;
+}
